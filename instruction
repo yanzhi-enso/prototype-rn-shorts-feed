@@ -1,0 +1,76 @@
+# Implementation Guide: Smooth Video Feed with `expo-video`
+
+## 1. Project Overview
+
+The goal is to create a seamless, vertical-scrolling video feed using **Expo**. The app must handle **DASH (.mpd)** streams on Android and **HLS (.m3u8)** on iOS. To achieve "zero-latency" playback, the agent must implement a pre-buffering strategy using a sliding window of video players.
+
+## 2. Data Source
+
+* **Source:** A local file named `videos.json` located in the root or assets folder.
+* **Requirement:** The agent should **import/require** this file directly and treat the data as a hard-coded constant.
+* **Format:**
+```json
+[
+  { "id": "1", "url": "https://example.com/video1.mpd" },
+  { "id": "2", "url": "https://example.com/video2.mpd" }
+]
+
+```
+
+
+*(Note: Use platform-conditional logic to swap `.mpd` for `.m3u8` if URLs for both formats are available.)*
+
+## 3. Technical Stack
+
+* **Framework:** Expo (Managed Workflow).
+* **Video Library:** `expo-video` (v1.0.0+).
+* **List Component:** `@shopify/flash-list` (for high-performance scrolling).
+* **State Management:** React Hooks (`useState`, `useRef`, `useCallback`).
+
+## 4. Key Implementation Requirements
+
+### A. The "Sliding Window" Pre-buffering
+
+To prevent buffering spinners during scrolls, the agent must maintain a "buffer window" around the active index.
+
+* **Active Index ():** Video is playing.
+* **Buffer Window ():** Video players are initialized and URLs are loaded, but playback is paused.
+* **Disposal:** Any index outside the window must nullify its `VideoPlayer` instance to conserve memory and prevents Android `ExoPlayer` crashes.
+
+### B. Architecture & Component Structure
+
+1. **`VideoFeed.tsx`**: Contains the `FlashList`. It tracks the `viewableItems` to determine the `activeId`.
+2. **`VideoItem.tsx`**: A memoized component representing one full-screen video.
+* It receives `isActive` and `shouldPreload` props.
+* It initializes `useVideoPlayer` only when `shouldPreload` is true.
+* It uses `useEffect` to trigger `.play()` and `.pause()` based on the `isActive` prop.
+
+
+
+### C. Performance Optimizations
+
+* **`useCaching`**: Set to `true` in the player configuration to allow disk caching for DASH segments.
+* **Snap-to-Alignment**: The `FlashList` must have `pagingEnabled={true}` and `decelerationRate="fast"` to mimic the TikTok feel.
+* **Native Controls**: Disable native controls (`nativeControls={false}`) to allow for a custom UI overlay (Like/Comment buttons).
+
+## 5. Implementation Instructions for the Agent
+
+1. **Install Dependencies**:
+`npx expo install expo-video @shopify/flash-list`
+2. **Read Data**: Import `videos.json`.
+3. **Setup FlashList**:
+* Set `estimatedItemSize` to the screen height.
+* Implement `onViewableItemsChanged` using a `useRef` to avoid unnecessary re-renders.
+
+
+4. **Handle Platform Logic**:
+```javascript
+const getSource = (url) => {
+  // Logic to switch extension based on Platform.OS
+  return Platform.OS === 'ios' ? url.replace('.mpd', '.m3u8') : url;
+};
+
+```
+
+
+5. **Lifecycle Management**: Ensure that when a video is no longer "visible" or "preloading," the player instance is fully destroyed to free up hardware decoders.
