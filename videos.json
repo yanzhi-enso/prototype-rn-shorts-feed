@@ -1,202 +1,252 @@
 [
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/24ccc45f-4c5e-4c5d-8842-71a6d7385a9d/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/24ccc45f-4c5e-4c5d-8842-71a6d7385a9d/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_00/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_00/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_00.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/3d84a4ce-8269-4dc3-903a-08caa61f924b/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/3d84a4ce-8269-4dc3-903a-08caa61f924b/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_01/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_01/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_01.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/c874c820-f2c9-469d-8cc7-33a90e5426af/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/c874c820-f2c9-469d-8cc7-33a90e5426af/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_02/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_02/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_02.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/fa3f1d78-e571-44ac-89ea-e54d8ed71d79/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/fa3f1d78-e571-44ac-89ea-e54d8ed71d79/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_03/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_03/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_03.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/2ec4ad4c-e80f-4cd3-8041-8f9938b195e7/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/2ec4ad4c-e80f-4cd3-8041-8f9938b195e7/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_04/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_04/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_04.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/d064d343-e54f-4616-b140-b166fca6a4e4/output_video/4/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/d064d343-e54f-4616-b140-b166fca6a4e4/output_video/4/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_05/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_05/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_05.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/1a5c7faf-995a-450a-b477-db62e8750bfe/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/1a5c7faf-995a-450a-b477-db62e8750bfe/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_06/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_06/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_06.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/785fb42b-e84d-44cc-8404-3f21f47c89b4/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/785fb42b-e84d-44cc-8404-3f21f47c89b4/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_07/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_07/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_07.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/ca2e4a61-7eeb-47a7-bba0-6ac615be84b9/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/ca2e4a61-7eeb-47a7-bba0-6ac615be84b9/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_08/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_08/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_08.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/9a0b4fc3-723a-4608-90e0-47f3c69e8d33/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/9a0b4fc3-723a-4608-90e0-47f3c69e8d33/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_09/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_09/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_09.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/8484d61b-d0fb-42d9-9d71-f8e6ccbb32e2/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/8484d61b-d0fb-42d9-9d71-f8e6ccbb32e2/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_10/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_10/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_10.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/cb1febf4-0e9e-4b0d-93d2-4b821b2e9cd6/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/cb1febf4-0e9e-4b0d-93d2-4b821b2e9cd6/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_11/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_11/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_11.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/fb92260c-174c-425c-8609-a2aa9ea2b588/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/fb92260c-174c-425c-8609-a2aa9ea2b588/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_12/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_12/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_12.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/aa505499-3d1b-4715-b6da-ff0984bc3851/output_video/5/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/aa505499-3d1b-4715-b6da-ff0984bc3851/output_video/5/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_13/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_13/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_13.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/627bab81-0ff0-4e69-9753-ec6968e158f0/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/627bab81-0ff0-4e69-9753-ec6968e158f0/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_14/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_14/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_14.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/a8eccd93-b52f-4ce0-a2bf-64c6d233de3d/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/a8eccd93-b52f-4ce0-a2bf-64c6d233de3d/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_15/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_15/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_15.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/5534d1ed-f3e9-4cb6-af0d-7300e41b6d49/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/5534d1ed-f3e9-4cb6-af0d-7300e41b6d49/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_16/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_16/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_16.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/49835c3c-af5f-4fc4-abc7-11cf4c1ea829/output_video/3/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/49835c3c-af5f-4fc4-abc7-11cf4c1ea829/output_video/3/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_17/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_17/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_17.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/959c3409-e20f-4835-8aff-4d5fb12197dc/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/959c3409-e20f-4835-8aff-4d5fb12197dc/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_18/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_18/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_18.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/f30298a3-ad29-4529-80ee-68de935dd235/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/f30298a3-ad29-4529-80ee-68de935dd235/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_19/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_19/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_19.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/c20f4ff7-667d-4ccd-92c7-0574e70fd644/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/c20f4ff7-667d-4ccd-92c7-0574e70fd644/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_20/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_20/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_20.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/7c4d7557-10be-4a28-8899-3ce0e332bb55/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/7c4d7557-10be-4a28-8899-3ce0e332bb55/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_21/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_21/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_21.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/1d0082f9-01fe-4c53-9943-ebf69183e32b/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/1d0082f9-01fe-4c53-9943-ebf69183e32b/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_22/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_22/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_22.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/f8c7e61a-d0fb-49f2-8ece-0ee506f678d4/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/f8c7e61a-d0fb-49f2-8ece-0ee506f678d4/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_23/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_23/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_23.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/9b970fdc-6b1f-40f8-9d7c-749b24493cec/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/9b970fdc-6b1f-40f8-9d7c-749b24493cec/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_24/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_24/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_24.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/72ca330d-8f83-4d69-996a-37b201264945/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/72ca330d-8f83-4d69-996a-37b201264945/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_25/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_25/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_25.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/d5cf1a74-b242-4bbe-8b53-497fbad6a092/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/d5cf1a74-b242-4bbe-8b53-497fbad6a092/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_26/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_26/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_26.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/042ffdcd-70e1-473b-aed9-4d237023bfa9/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/042ffdcd-70e1-473b-aed9-4d237023bfa9/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_27/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_27/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_27.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/d2b9a7fa-3f7a-44b1-b8ec-2a5dc91ed2a6/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/d2b9a7fa-3f7a-44b1-b8ec-2a5dc91ed2a6/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_28/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_28/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_28.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/47805efe-3b8f-4093-94ff-afe2229200c0/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/47805efe-3b8f-4093-94ff-afe2229200c0/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_29/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_29/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_29.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/f9e0bfa0-b2f4-455f-83cc-f0aed5b20fb8/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/f9e0bfa0-b2f4-455f-83cc-f0aed5b20fb8/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_30/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_30/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_30.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/bd51bfa8-adc4-4705-b645-d2cda4250e57/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/bd51bfa8-adc4-4705-b645-d2cda4250e57/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_31/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_31/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_31.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/7fea7f1a-ce30-4492-81a9-ded7b7a6ca4e/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/7fea7f1a-ce30-4492-81a9-ded7b7a6ca4e/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_32/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_32/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_32.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/94f04db1-423d-4ee4-a499-ff611a59a757/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/94f04db1-423d-4ee4-a499-ff611a59a757/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_33/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_33/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_33.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/ec244bb4-f201-4c09-b9f6-e8d1a60d0043/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/ec244bb4-f201-4c09-b9f6-e8d1a60d0043/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_34/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_34/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_34.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/499e3674-03c3-443e-aeee-04a765f95864/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/499e3674-03c3-443e-aeee-04a765f95864/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_35/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_35/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_35.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/c805dc7b-ece7-4186-bd30-0b2dc6d41b25/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/c805dc7b-ece7-4186-bd30-0b2dc6d41b25/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_36/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_36/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_36.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/5e7ff8e9-14f2-4383-ba95-0cafaeb0f42e/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/5e7ff8e9-14f2-4383-ba95-0cafaeb0f42e/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_37/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_37/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_37.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/7c526b76-721d-4282-9745-72169d7124fb/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/7c526b76-721d-4282-9745-72169d7124fb/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_38/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_38/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_38.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/a2e4b570-b56a-4efa-adc8-2ab0e5969251/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/a2e4b570-b56a-4efa-adc8-2ab0e5969251/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_39/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_39/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_39.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/c926d7be-4f45-44ee-b4b4-01288e7991b9/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/c926d7be-4f45-44ee-b4b4-01288e7991b9/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_40/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_40/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_40.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/2f75f29d-5255-4b94-87ce-bd2cad687ebf/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/2f75f29d-5255-4b94-87ce-bd2cad687ebf/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_41/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_41/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_41.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/11abf0ba-3938-4deb-b9a0-07922bf1a491/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/11abf0ba-3938-4deb-b9a0-07922bf1a491/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_42/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_42/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_42.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/657416b8-06c7-40c4-bca4-7dca6a62f511/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/657416b8-06c7-40c4-bca4-7dca6a62f511/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_43/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_43/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_43.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/5415ee95-106b-4f80-a2e1-60da959a1101/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/5415ee95-106b-4f80-a2e1-60da959a1101/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_44/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_44/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_44.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/102ebfb2-a060-4824-a439-b398a6d62b9c/output_video/2/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/102ebfb2-a060-4824-a439-b398a6d62b9c/output_video/2/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_45/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_45/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_45.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/346f6d02-6ace-436d-bca2-356a0d7ee3bf/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/346f6d02-6ace-436d-bca2-356a0d7ee3bf/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_46/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_46/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_46.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/c6e95db4-779f-47f7-a735-79a8979a8a2f/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/c6e95db4-779f-47f7-a735-79a8979a8a2f/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_47/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_47/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_47.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/39ef563c-0af8-49c3-9658-6ef04f052487/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/39ef563c-0af8-49c3-9658-6ef04f052487/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_48/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_48/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_48.mp4"
   },
   {
-    "video_manifest_url": "https://storage.googleapis.com/shorts-scenes/6da5eca8-3ca3-4a03-8517-ae8bbaf39373/output_video/1/dash/manifest.mpd",
-    "video_url": "https://storage.googleapis.com/shorts-scenes/6da5eca8-3ca3-4a03-8517-ae8bbaf39373/output_video/1/video.mp4"
+    "video_manifest_url": "https://storage.googleapis.com/jimmys-playground/dash/video_49/manifest.mpd",
+    "video_hls_url": "https://storage.googleapis.com/jimmys-playground/hls/video_49/manifest.m3u8",
+    "video_url": "https://storage.googleapis.com/jimmys-playground/videos/video_49.mp4"
   }
 ]

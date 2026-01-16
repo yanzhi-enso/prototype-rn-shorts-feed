@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-import { StyleSheet, Dimensions, View } from 'react-native';
+import { StyleSheet, Dimensions, View, Platform } from 'react-native';
 import PagerView from 'react-native-pager-view';
 import { VideoItem } from './VideoItem';
 
@@ -9,8 +9,9 @@ const { height: SCREEN_HEIGHT } = Dimensions.get('window');
 const BUFFER_SIZE = 5;
 
 interface VideoData {
-  video_manifest_url: string;
-  video_url: string;
+  video_manifest_url: string; // DASH (.mpd) - best for Android
+  video_hls_url: string;      // HLS (.m3u8) - best for iOS
+  video_url: string;          // Raw MP4 fallback
 }
 
 interface VideoFeedProps {
@@ -30,7 +31,11 @@ export function VideoFeed({ videos, useStreaming = false }: VideoFeedProps) {
 
   const getVideoUrl = useCallback(
     (item: VideoData) => {
-      return useStreaming ? item.video_manifest_url : item.video_url;
+      if (!useStreaming) {
+        return item.video_url;
+      }
+      // iOS: use HLS, Android: use DASH
+      return Platform.OS === 'ios' ? item.video_hls_url : item.video_manifest_url;
     },
     [useStreaming]
   );
